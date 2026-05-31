@@ -51,7 +51,7 @@ gcc --version
 ## Como compilar
 
 ```bash
-cd t5-compiladores
+cd t5
 mvn package
 ```
 
@@ -63,7 +63,7 @@ O comando acima:
 O JAR será gerado em:
 
 ```
-t5-compiladores/target/compilador.jar
+t5/target/compilador.jar
 ```
 
 ---
@@ -138,7 +138,7 @@ Fim da compilacao
 ## Estrutura do projeto
 
 ```
-t5-compiladores/
+t5/
 ├── src/
 │   └── main/
 │       ├── antlr4/
